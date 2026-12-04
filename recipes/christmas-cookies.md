@@ -1,6 +1,6 @@
 # Clementine & Cranberry Cutout Cookies
 
-![Christmas cookie assortment](../IMG_7763.jpeg)
+![Christmas cookie assortment](../images/clementine-cranberry-cookies.jpeg)
 
 Chill: 30–60 min · Oven: 170°C · Bake: 10–12 min · Thickness: 5 mm
 
